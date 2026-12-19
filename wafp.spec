@@ -18,7 +18,7 @@ WAFP is a Web Application Finger Printer written in ruby using a SQLite3 DB.
 
 %prep
 %setup -q -n %{name}-%{version}-%{snapshot}
-%patch0 -p 1
+%patch 0 -p 1
 
 %build
 
